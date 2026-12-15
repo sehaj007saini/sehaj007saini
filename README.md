@@ -1,148 +1,240 @@
-# Hi, I'm Sehajpreet Singh 👋
+<h1 align="center">Hi 👋, I'm Sehajpreet Singh</h1>
 
-### Computer Science Undergraduate | Java Full-Stack Developer
+<h3 align="center">Computer Science Undergraduate | Java Full-Stack Developer</h3>
 
-I'm a Computer Science undergraduate passionate about software development, problem solving, and building practical applications.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems" alt="Typing SVG" />
+</p>
 
-I work primarily with **Java, Spring Boot, React, and PostgreSQL**, and I'm currently exploring **Machine Learning**.
-
----
-
-## About Me
-
-I'm currently pursuing a **B.Tech in Computer Science and Engineering** at Amritsar Group of Colleges.
-
-I enjoy building full-stack applications, developing REST APIs, working with databases, and learning new technologies through practical projects.
-
-I'm also interested in open-source development and continuously improving my problem-solving and development skills.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sehaj007saini&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/sehaj007saini?label=Followers&style=flat&color=blue" alt="GitHub Followers" />
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-### Languages
+```javascript
+const sehajpreet = {
+    name: "Sehajpreet Singh",
+    location: "Punjab, India",
+    education: "B.Tech CSE (2024-2028)",
+    college: "Amritsar Group of Colleges",
+    role: "Java Full-Stack Developer",
+
+    technologies: {
+        languages: ["Java", "JavaScript", "SQL"],
+        frontend: ["React", "Tailwind CSS", "HTML", "CSS"],
+        backend: ["Spring Boot", "Kafka", "REST APIs"],
+        databases: ["PostgreSQL"],
+        aiMl: ["Machine Learning", "Deep Learning"],
+        tools: ["Docker", "Git", "GitHub", "Maven", "Postman"]
+    },
+
+    interests: [
+        "Full-Stack Development",
+        "Problem Solving",
+        "Machine Learning",
+        "Deep Learning",
+        "Open Source"
+    ],
+
+    goal: "Building scalable applications and solving real-world problems."
+};
+```
+
+I'm a Computer Science undergraduate passionate about software development, problem-solving, and building practical applications.
+
+I primarily work with **Java, Spring Boot, React, PostgreSQL, and Docker**, with interests in **Machine Learning and Deep Learning**.
+
+I enjoy developing full-stack applications, designing REST APIs, and exploring technologies that solve real-world problems.
+
+---
+
+## 🛠️ Technical Expertise
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,sql" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,maven,kafka" />
+</p>
+
 - Java
-- JavaScript
+- Spring Boot
+- Apache Kafka
+- REST APIs
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+- PostgreSQL
 - SQL
 
-### Frontend
-- HTML
-- CSS
-- React
-- Tailwind CSS
+### 🤖 Artificial Intelligence & Machine Learning
 
-### Backend & Database
-- Spring Boot
-- REST APIs
-- PostgreSQL
+- Machine Learning
+- Deep Learning
+- Random Forest
+- ML Model Integration
+- FastAPI
 
-### Tools & Technologies
-- Git
-- GitHub
-- Maven
-- Docker
-- Postman
-- VS Code
+### 🔧 Tools & Technologies
 
-### Core Concepts
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+</p>
+
+### 🧠 Core Concepts
+
 - Data Structures & Algorithms
 - Object-Oriented Programming
-- DBMS
-
-### Currently Learning
-- Machine Learning
+- Database Management Systems
+- RESTful API Development
+- Full-Stack Application Development
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 1. E-Commerce Website
+### 🛒 1. E-Commerce Website
 
-**Tech Stack:** Spring Boot · React · PostgreSQL · JWT
+**Tech Stack:** Java · Spring Boot · React · PostgreSQL · JWT
 
-A full-stack e-commerce platform built with a React frontend and Spring Boot backend.
+A full-stack e-commerce platform featuring secure authentication, product management, shopping cart functionality, and order management.
 
 **Key Features:**
-- Secure JWT-based authentication
-- RESTful APIs
-- User management
-- Product management
+
+- JWT-based authentication
+- RESTful API integration
+- Product and user management
 - Shopping cart functionality
 - Order management
-- Full CRUD operations
-- PostgreSQL database integration
+- Complete CRUD operations
 
-**Repository:** https://github.com/sehaj007saini/E-Commerce
+🔗 [View Repository](https://github.com/sehaj007saini/E-Commerce)
 
 ---
 
-### 2. Disease Prediction Website
+### 🏥 2. Disease Prediction Website
 
 **Tech Stack:** Spring Boot · React · FastAPI · PostgreSQL · Random Forest
 
-A full-stack disease prediction platform that combines web development with machine learning.
+A machine-learning-powered disease prediction platform integrating full-stack development with a machine learning microservice.
 
 **Key Features:**
-- React-based frontend
+
+- React frontend
 - Spring Boot backend
-- User authentication
-- REST APIs
-- FastAPI machine learning microservice
+- FastAPI ML microservice
 - Random Forest prediction model
-- PostgreSQL database
-- User and patient data management
-- Communication between Spring Boot and FastAPI through REST
+- PostgreSQL integration
+- User authentication
 - Real-time predictions
 
-**Repository:** https://github.com/sehaj007saini/Disease-Prediction
+🔗 [View Repository](https://github.com/sehaj007saini/Disease-Prediction)
 
 ---
 
-### 3. Weather App
+### 🌦️ 3. Weather Application
 
-**Tech Stack:** JavaScript · API Integration
+**Tech Stack:** JavaScript · Weather API · HTML · CSS
 
-A web application that displays real-time weather information using a public API.
+A responsive weather application displaying real-time weather information using public API integration.
 
 **Key Features:**
-- Public weather API integration
-- Real-time weather data
-- JavaScript-based implementation
-- Simple and responsive interface
+
+- Real-time weather information
+- API integration
+- Responsive interface
+- Dynamic weather data
 
 ---
 
 ## 🏆 Achievements
 
-- **93%** in NPTEL's *Joy of Computing Using Python*
-- **Contributor** — GirlScript Summer of Code
-- **1400+** rapid chess rating
-- Active problem solver on **LeetCode**
+- 🥇 Scored **93%** in NPTEL's *Joy of Computing Using Python*.
+- 💻 Contributor at **GirlScript Summer of Code**.
+- ♟️ Achieved **1400+ Rapid Chess Rating**.
+- 🚀 Active problem solver on **LeetCode**.
 
 ---
 
 ## 🎓 Education
 
-### B.Tech in Computer Science and Engineering
+**B.Tech in Computer Science and Engineering**
 
-**Amritsar Group of Colleges**  
-2024 – 2028
+Amritsar Group of Colleges
 
----
-
-## 📫 Connect With Me
-
-**Email:**  
-[sehajsainif5@gmail.com](mailto:sehajsainif5@gmail.com)
-
-**LinkedIn:**  
-[linkedin.com/in/sehajpreet-singh-226775336](https://www.linkedin.com/in/sehajpreet-singh-226775336)
-
-**LeetCode:**  
-[leetcode.com/u/Sehaj007saini](https://leetcode.com/u/Sehaj007saini/)
+📅 2024 – 2028
 
 ---
 
-### 💡 Always learning. Always building.
+## 📊 GitHub Statistics
 
-© 2026 Sehajpreet Singh
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sehaj007saini&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sehajpreet-singh-226775336">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/sehaj007saini">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:sehajsainif5@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://leetcode.com/u/Sehaj007saini/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
+
+---
+
+## 💡 Developer Philosophy
+
+<p align="center">
+  <i>"Great software isn't just about writing code; it's about solving problems, creating value, and continuously learning."</i>
+</p>
+
+<p align="center">
+  <b>⚡ Always Building | 🚀 Always Improving | 💻 Always Growing</b>
+</p>
+
+<p align="center">
+  © 2026 Sehajpreet Singh
+</p>
