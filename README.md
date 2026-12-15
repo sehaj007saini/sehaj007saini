@@ -2,9 +2,14 @@
 
 \<h3 align="center">Computer Science Undergraduate | Java Full-Stack Developer\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems)" alt="Typing SVG">
+\</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sehaj007saini&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=sehaj007saini\&label=Profile%20Views\&color=blue\&style=flat)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/sehaj007saini?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/sehaj007saini?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sehaj007saini&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=sehaj007saini\&label=Profile%20Views\&color=blue\&style=flat)" alt="Profile Views">
+&#x20; \<img src="[https://img.shields.io/github/followers/sehaj007saini?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/sehaj007saini?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers">
+\</p>
 
 ---
 
@@ -45,35 +50,47 @@ I primarily work with **Java, Spring Boot, React, PostgreSQL, MySQL, and Docker*
 
 ---
 
-## 🛠️ Technical Expertise
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,python,js](https://skillicons.dev/icons?i=java,cpp,python,js)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,python,js](https://skillicons.dev/icons?i=java,cpp,python,js)" alt="Programming Languages">
 \</p>
+
+- Java
+- C++
+- Python
+- JavaScript
+- SQL
 
 ### 🎨 Frontend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" alt="Frontend Technologies">
 \</p>
+
+- HTML
+- CSS
+- React
+- Tailwind CSS
 
 ### ⚙️ Backend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven,kafka](https://skillicons.dev/icons?i=spring,maven,kafka)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" alt="Backend Technologies">
 \</p>
 
 - Java
 - Spring Boot
 - Apache Kafka
 - REST APIs
+- FastAPI
 
 ### 🗄️ Databases
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" alt="Databases">
 \</p>
 
 - PostgreSQL
@@ -86,13 +103,16 @@ I primarily work with **Java, Spring Boot, React, PostgreSQL, MySQL, and Docker*
 - Deep Learning
 - Random Forest
 - ML Model Integration
-- FastAPI
 
 ### 🔧 Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" alt="Tools and Technologies"> \</p>
+
+- Git & GitHub
+- Docker
+- Maven
+- Postman
+- VS Code
 
 ### 🧠 Core Concepts
 
@@ -149,7 +169,7 @@ A machine-learning-powered disease prediction platform integrating full-stack de
 
 **Tech Stack:** JavaScript · Weather API · HTML · CSS
 
-A responsive weather application displaying real-time weather information using public API integration.
+A responsive weather application displaying real-time weather information using API integration.
 
 **Key Features:**
 
@@ -181,26 +201,21 @@ Amritsar Group of Colleges
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=sehaj007saini\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sehaj007saini\&show_icons=true\&show=prs_merged\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics and Merged Pull Requests">   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sehaj007saini&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sehaj007saini\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sehaj007saini&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sehaj007saini\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"> \</p>
 
 ---
 
 ## 📈 Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph"> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sehajpreet-singh-226775336](https://www.linkedin.com/in/sehajpreet-singh-226775336)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/sehaj007saini](https://github.com/sehaj007saini)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:sehajsainif5\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://leetcode.com/u/Sehaj007saini/](https://leetcode.com/u/Sehaj007saini/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/sehajpreet-singh-226775336](https://www.linkedin.com/in/sehajpreet-singh-226775336)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a>   \<a href="[https://github.com/sehaj007saini](https://github.com/sehaj007saini)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="mailto\:sehajsainif5\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" alt="Email">   \</a>   \<a href="[https://leetcode.com/u/Sehaj007saini/](https://leetcode.com/u/Sehaj007saini/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" alt="LeetCode">   \</a> \</p>
 
 ---
 
