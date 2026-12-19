@@ -1,222 +1,178 @@
-# Hi 👋, I'm Sehajpreet Singh
+# 👋 Hey, I'm Sehajpreet Singh!
 
-### 💻 Computer Science Undergraduate | Java Full-Stack Developer
+### 💻 Java Full-Stack Developer | Computer Science Undergraduate
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Full-Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Machine+Learning+%7C+Deep+Learning;Building+Projects+That+Solve+Problems)" />
-\</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=36BCF7&center=false&vCenter=true&width=650&lines=Building+Scalable+Applications;Java+%7C+Spring+Boot+%7C+React;Exploring+Machine+Learning+%26+AI;Turning+Ideas+Into+Reality)](https://git.io/typing-svg)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=sehaj007saini&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=sehaj007saini\&label=Profile%20Views\&color=blue\&style=flat)" />
-&#x20; \<img src="[https://img.shields.io/github/followers/sehaj007saini?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/sehaj007saini?label=Followers\&style=flat\&color=blue)" />
-\</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=sehaj007saini&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)](https://github.com/sehaj007saini)
+[![GitHub Followers](https://img.shields.io/github/followers/sehaj007saini?style=for-the-badge&color=blue&label=FOLLOWERS)](https://github.com/sehaj007saini?tab=followers)
 
 ---
 
 ## 🚀 About Me
 
-👋 Hi! I'm **Sehajpreet Singh**, a Computer Science undergraduate passionate about software development, problem-solving, and building practical applications.
+I'm **Sehajpreet Singh**, a Computer Science undergraduate who loves building software, solving problems, and exploring new technologies.
 
-- 🎓 **Education:** B.Tech in Computer Science (2024–2028)
-- 🏫 **College:** Amritsar Group of Colleges
-- 📍 **Location:** Punjab, India
-- 💻 **Role:** Java Full-Stack Developer
-- 🌱 **Currently Exploring:** Machine Learning, Deep Learning & Scalable Applications
-- 🎯 **Goal:** Building scalable applications and solving real-world problems.
+- 🎓 B.Tech Computer Science | 2024–2028
+- 🏫 Amritsar Group of Colleges
+- 📍 Punjab, India
+- 💻 Java Full-Stack Developer
+- 🌱 Exploring Machine Learning & Deep Learning
+- 🎯 Interested in scalable applications and real-world problem solving.
 
-### 💡 What I Work With
-
-- **Programming:** Java, C++, Python, JavaScript, SQL
-- **Frontend:** React, HTML, CSS, Tailwind CSS
-- **Backend:** Spring Boot, Kafka, REST APIs, FastAPI
-- **Databases:** PostgreSQL, MySQL
-- **AI/ML:** Machine Learning, Deep Learning
-- **Tools:** Docker, Git, GitHub, Maven, Postman
-
-I'm particularly interested in **Full-Stack Development, Problem Solving, Artificial Intelligence, and Open Source Contributions.**
+> I believe in learning by building, improving through challenges, and turning ideas into useful products.
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Tech Stack
 
-### 💻 Programming Languages
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,python,js](https://skillicons.dev/icons?i=java,cpp,python,js)" />
-\</p>
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-- Java
-- C++
-- Python
-- JavaScript
-- SQL
+### Backend
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-### 🎨 Frontend Development
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
-\</p>
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-- HTML
-- CSS
-- React
-- Tailwind CSS
-
-### ⚙️ Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" />
-\</p>
-
-- Java
-- Spring Boot
-- Apache Kafka
-- REST APIs
-- FastAPI
-
-### 🗄️ Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-\</p>
-
-- PostgreSQL
-- MySQL
-- SQL
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-- Machine Learning
-- Deep Learning
-- Random Forest
-- ML Model Integration
-
-### 🔧 Tools & Technologies
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" />
-\</p>
-
-- Git & GitHub
-- Docker
-- Maven
-- Postman
-- VS Code
-
-### 🧠 Core Concepts
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- RESTful API Development
-- Full-Stack Application Development
+### AI & Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-412991?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
+![Random Forest](https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge)
 
 ---
 
-## 🚀 Featured Projects
+## 🔥 Featured Projects
 
-### 🛒 1. E-Commerce Website
+### 🛒 E-Commerce Website
 
-**Tech Stack:** Java · Spring Boot · React · PostgreSQL · JWT
+![Java](https://img.shields.io/badge/Java-orange?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-green?style=flat-square)
+![React](https://img.shields.io/badge/React-blue?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=flat-square)
 
-A full-stack e-commerce platform featuring secure authentication, product management, shopping cart functionality, and order management.
+A full-stack e-commerce application featuring secure authentication, product management, shopping cart functionality, and order processing.
 
-**Key Features:**
+**Highlights**
+- 🔐 JWT-based authentication
+- 🛍️ Product and user management
+- 🛒 Shopping cart functionality
+- 📦 Order management
+- 🔗 RESTful API integration
+- ⚙️ CRUD operations
 
-- JWT-based authentication
-- RESTful API integration
-- Product and user management
-- Shopping cart functionality
-- Order management
-- Complete CRUD operations
-
-
-
----
-
-### 🏥 2. Disease Prediction Website
-
-**Tech Stack:** Spring Boot · React · FastAPI · PostgreSQL · Random Forest
-
-A machine-learning-powered disease prediction platform integrating full-stack development with a machine learning microservice.
-
-**Key Features:**
-
-- React frontend
-- Spring Boot backend
-- FastAPI ML microservice
-- Random Forest prediction model
-- PostgreSQL integration
-- User authentication
-- Real-time predictions
-
-
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/sehaj007saini/E-Commerce)
 
 ---
 
-### 🌦️ 3. Weather Application
+### 🏥 Disease Prediction Platform
 
-**Tech Stack:** JavaScript · Weather API · HTML · CSS
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-green?style=flat-square)
+![React](https://img.shields.io/badge/React-blue?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-teal?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/ML-purple?style=flat-square)
 
-A responsive weather application displaying real-time weather information using API integration.
+A machine-learning-powered disease prediction platform integrating a full-stack application with an ML microservice.
 
-**Key Features:**
+**Highlights**
+- 🧠 Random Forest prediction model
+- ⚛️ React frontend
+- ☕ Spring Boot backend
+- 🚀 FastAPI ML microservice
+- 🗄️ PostgreSQL integration
+- 🔐 User authentication
 
-- Real-time weather information
-- API integration
-- Responsive interface
-- Dynamic weather data
-
----
-
-## 🏆 Achievements
-
-- 🥇 Scored **93%** in NPTEL's *Joy of Computing Using Python*.
-- 💻 Contributor at **GirlScript Summer of Code**.
-- ♟️ Achieved **1400+ Rapid Chess Rating**.
-- 🚀 Active problem solver on LeetCode.
-- 🦈 GitHub Pull Shark Achievement.
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/sehaj007saini/Disease-Prediction)
 
 ---
 
-## 🎓 Education
+### 🌦️ Weather Application
 
-**B.Tech in Computer Science and Engineering**
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-orange?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-blue?style=flat-square)
 
-Amritsar Group of Colleges
+A responsive weather application that displays real-time weather information through API integration.
 
-📅 2024 – 2028
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sehaj007saini\&show_icons=true\&show=prs_merged\&theme=tokyonight\&hide_border=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sehaj007saini&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sehaj007saini\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Highlights**
+- 🌤️ Real-time weather information
+- 🔗 Weather API integration
+- 📱 Responsive interface
+- ⚡ Dynamic weather updates
 
 ---
 
-## 📈 Contribution Graph
+## 🏆 Achievements & Milestones
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini\&theme=tokyo-night\&hide_border=true)" /> \</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sehajpreet-singh-226775336](https://www.linkedin.com/in/sehajpreet-singh-226775336)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/sehaj007saini](https://github.com/sehaj007saini)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:sehajsainif5\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://leetcode.com/u/Sehaj007saini/](https://leetcode.com/u/Sehaj007saini/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
-
----
-
-## 💡 Developer Philosophy
-
-\<p align="center">   \<i>"Great software isn't just about writing code; it's about solving problems, creating value, and continuously learning."\</i> \</p>
-
-\<h3 align="center">   ⚡ Always Building | 🚀 Always Improving | 💻 Always Growing \</h3>
+| Achievement | Recognition |
+|:---|:---|
+| 🥇 NPTEL | 93% in Joy of Computing Using Python |
+| 💻 Open Source | GirlScript Summer of Code Contributor |
+| ♟️ Chess | 1400+ Rapid Rating |
+| 🚀 Problem Solving | Active LeetCode Problem Solver |
+| 🦈 GitHub | Pull Shark Achievement |
 
 ---
 
-\<p align="center">
-&#x20; © 2026 Sehajpreet Singh | Built with ❤️ and Markdown
-\</p>
+## 📊 GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sehaj007saini&theme=tokyonight&hide_border=true)
+
+---
+
+## 📈 Contribution Activity
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sehaj007saini&theme=tokyo-night&hide_border=true&area=true)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with developers, collaborating on projects, and learning new things.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sehajpreet-singh-226775336)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/sehaj007saini)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sehaj007saini/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sehajsainif5@gmail.com)
+
+---
+
+## 💭 Developer Philosophy
+
+> "Great software isn't just about writing code; it's about solving problems, creating value, and continuously learning."
+
+### ⚡ Always Learning. Always Building. Always Growing.
+
+---
+
+⭐ **If you like my work, consider following me on GitHub!**
+
+<p align="center">© 2026 Sehajpreet Singh · Crafted with ❤️ and Code</p>
