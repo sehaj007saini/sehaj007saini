@@ -137,7 +137,7 @@ A responsive weather application that displays real-time weather information thr
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sehaj007saini&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
 ![Merged PRs](https://github-readme-stats.vercel.app/api?username=sehaj007saini&show=prs_merged&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sehaj007saini&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
